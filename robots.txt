@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ludgeroadvocacia.adv.br/sitemap.xml
