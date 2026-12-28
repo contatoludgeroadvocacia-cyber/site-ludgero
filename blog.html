@@ -6,7 +6,7 @@
   <title>Blog Jurídico | Ludgero Advocacia — OAB/PR 70.965</title>
   <meta name="description" content="Artigos e informativos jurídicos do escritório Ludgero Advocacia — Dr. Paulo Ricardo Ludgero (OAB/PR 70.965). Mais de 15 anos de atuação. Sede em Fazenda Rio Grande/PR e atendimento em todo o Brasil por videoconferência.">
   <meta name="robots" content="index, follow">
-  <link rel="icon" type="image/jpeg" href="img/logo.png.jpg">
+  <link rel="icon" type="image/png" href="logo.png.png">
   <style>
     :root {
       --navy-dark: #0b192c;
@@ -105,6 +105,7 @@
       border-radius: 50%;
       object-fit: cover;
       border: 2px solid var(--gold);
+      background-color: var(--white);
     }
 
     .brand-text h1 {
@@ -624,7 +625,7 @@
     <div class="container">
       <nav class="navbar">
         <a href="index.html" class="brand">
-          <img src="img/logo.png.jpg" alt="Logotipo Ludgero Advocacia">
+          <img src="logo.png.png" alt="Logotipo Ludgero Advocacia">
           <div class="brand-text">
             <h1>LUDGERO ADVOCACIA</h1>
             <span>Blog Jurídico • OAB/PR 70.965</span>
@@ -636,7 +637,7 @@
         <ul class="nav-menu" id="navMenu">
           <li><a href="index.html">Início</a></li>
           <li><a href="index.html#areas">Áreas de Atuação</a></li>
-          <li><a href="index.html#sobre">O Advogado</a></li>
+          <li><a href="index.html#sobre">O Escritório</a></li>
           <li><a href="blog.html" style="color: var(--gold-light); font-weight: 700;">Blog</a></li>
           <li><a href="#sugestoes-gerais">Sugestões</a></li>
           <li><a href="index.html#contato">Contato</a></li>
@@ -655,7 +656,6 @@
   </div>
 
   <main class="container">
-    <!-- Filtros -->
     <div class="filter-bar">
       <button class="filter-btn active" data-filter="todos">Todos os Artigos</button>
       <button class="filter-btn" data-filter="digital">Direito Digital</button>
@@ -698,7 +698,6 @@
           </div>
         </div>
 
-        <!-- Avaliação 5 Estrelas + Comentários + Sugestões do Artigo -->
         <div class="interaction-box">
           <div class="rating-row">
             <span class="rating-label">Avaliação do Artigo (1 a 5 estrelas):</span>
@@ -713,7 +712,6 @@
           </div>
 
           <div class="interaction-grid">
-            <!-- Parte de Comentários -->
             <div class="interaction-panel">
               <div class="panel-title">Comentários</div>
               <p class="panel-subtitle">Compartilhe sua opinião sobre a leitura deste artigo.</p>
@@ -725,7 +723,6 @@
               <div class="comment-list" data-comment-list></div>
             </div>
 
-            <!-- Parte de Sugestões -->
             <div class="interaction-panel">
               <div class="panel-title">Sugestões</div>
               <p class="panel-subtitle">Sugira aprofundamentos ou novos temas relacionados.</p>
@@ -774,7 +771,6 @@
           </div>
         </div>
 
-        <!-- Avaliação 5 Estrelas + Comentários + Sugestões do Artigo -->
         <div class="interaction-box">
           <div class="rating-row">
             <span class="rating-label">Avaliação do Artigo (1 a 5 estrelas):</span>
@@ -789,7 +785,6 @@
           </div>
 
           <div class="interaction-grid">
-            <!-- Parte de Comentários -->
             <div class="interaction-panel">
               <div class="panel-title">Comentários</div>
               <p class="panel-subtitle">Compartilhe sua opinião sobre a leitura deste artigo.</p>
@@ -801,7 +796,6 @@
               <div class="comment-list" data-comment-list></div>
             </div>
 
-            <!-- Parte de Sugestões -->
             <div class="interaction-panel">
               <div class="panel-title">Sugestões</div>
               <p class="panel-subtitle">Sugira aprofundamentos ou novos temas relacionados.</p>
@@ -850,6 +844,203 @@
           </div>
         </div>
 
-        <!-- Avaliação 5 Estrelas + Comentários + Sugestões do Artigo -->
         <div class="interaction-box">
           <div class="rating-row">
+            <span class="rating-label">Avaliação do Artigo (1 a 5 estrelas):</span>
+            <div class="stars" data-rating-widget>
+              <button type="button" class="star-btn" data-star="1" aria-label="1 estrela">★</button>
+              <button type="button" class="star-btn" data-star="2" aria-label="2 estrelas">★</button>
+              <button type="button" class="star-btn" data-star="3" aria-label="3 estrelas">★</button>
+              <button type="button" class="star-btn" data-star="4" aria-label="4 estrelas">★</button>
+              <button type="button" class="star-btn" data-star="5" aria-label="5 estrelas">★</button>
+              <span class="rating-summary">Clique nas estrelas para avaliar</span>
+            </div>
+          </div>
+
+          <div class="interaction-grid">
+            <div class="interaction-panel">
+              <div class="panel-title">Comentários</div>
+              <p class="panel-subtitle">Compartilhe sua opinião sobre a leitura deste artigo.</p>
+              <form class="comment-form" data-comment-form>
+                <input type="text" name="author" placeholder="Seu nome" required maxlength="60">
+                <textarea name="text" placeholder="Escreva seu comentário (não insira dados pessoais sensíveis)." required maxlength="600"></textarea>
+                <button type="submit" class="comment-submit">Publicar Comentário</button>
+              </form>
+              <div class="comment-list" data-comment-list></div>
+            </div>
+
+            <div class="interaction-panel">
+              <div class="panel-title">Sugestões</div>
+              <p class="panel-subtitle">Sugira aprofundamentos ou novos temas relacionados.</p>
+              <form class="comment-form" data-suggestion-form>
+                <input type="text" name="author" placeholder="Seu nome" required maxlength="60">
+                <textarea name="text" placeholder="Qual tema ou dúvida jurídica gostaria de ver nos próximos artigos?" required maxlength="600"></textarea>
+                <button type="submit" class="suggestion-submit">Enviar Sugestão</button>
+              </form>
+              <div class="comment-list" data-suggestion-list></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Caixa Geral de Sugestões para o Blog -->
+    <section id="sugestoes-gerais" class="suggestions-section">
+      <h3>Caixa de Sugestões de Pautas e Melhorias do Blog</h3>
+      <p>Tem alguma sugestão de tema jurídico para abordarmos em nossos próximos artigos ou melhoria para o portal? Registre abaixo.</p>
+      <form class="general-suggestion-form" id="generalSuggestionForm">
+        <input type="text" name="author" placeholder="Seu nome" required maxlength="60">
+        <select name="area" required>
+          <option value="Direito Cível">Direito Cível</option>
+          <option value="Direito do Consumidor">Direito do Consumidor</option>
+          <option value="Direito Digital">Direito Digital</option>
+          <option value="Direito de Família">Direito de Família</option>
+          <option value="Direito Penal">Direito Penal</option>
+          <option value="Direito Empresarial">Direito Empresarial</option>
+          <option value="Direito Condominial">Direito Condominial</option>
+          <option value="Direito Eleitoral">Direito Eleitoral</option>
+          <option value="Sugestão Geral para o Blog">Sugestão Geral para o Blog</option>
+        </select>
+        <textarea name="text" placeholder="Descreva sua sugestão de tema ou melhoria (evite inserir dados pessoais ou detalhes sigilosos de processos)." required maxlength="600"></textarea>
+        <div class="general-suggestion-actions">
+          <button type="submit" class="suggestion-submit">Registrar Sugestão no Blog</button>
+        </div>
+      </form>
+      <div class="comment-list" id="generalSuggestionList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Ludgero Advocacia</strong> — Dr. Paulo Ricardo Ludgero (<strong>OAB/PR 70.965</strong>) | Mais de 15 anos de atuação • Sede em Fazenda Rio Grande/PR e atendimento por videoconferência em todo o Brasil.</p>
+      <p><strong>Aviso Ético (Provimento nº 205/2021 CFOAB) e LGPD:</strong> Os artigos publicados neste blog possuem finalidade exclusivamente informativa e educativa, não configurando consulta jurídica nem promessa de resultado.</p>
+      <p style="color: #d1d5db; margin-top: 10px;">© 2026 Ludgero Advocacia — Fazenda Rio Grande/PR — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    menuToggle.addEventListener('click', function () {
+      navMenu.classList.toggle('active');
+    });
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const posts = document.querySelectorAll('.post-card');
+
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterButtons.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        const category = btn.getAttribute('data-filter');
+
+        posts.forEach(function (post) {
+          if (category === 'todos' || post.getAttribute('data-category') === category) {
+            post.style.display = 'block';
+          } else {
+            post.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    function escapeHTML(str) {
+      return str.replace(/[&<>"']/g, function (tag) {
+        const chars = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+        return chars[tag] || tag;
+      });
+    }
+
+    function bindEntryList(storageKey, formEl, listEl, emptyMessage, prefixBadge) {
+      function render() {
+        const items = JSON.parse(localStorage.getItem(storageKey) || '[]');
+        if (!items.length) {
+          listEl.innerHTML = '<div class="empty-comments">' + emptyMessage + '</div>';
+          return;
+        }
+        listEl.innerHTML = items.map(function (item) {
+          const badge = item.area ? ' • ' + escapeHTML(item.area) : (prefixBadge ? ' • ' + prefixBadge : '');
+          return (
+            '<div class="comment-item">' +
+              '<div class="comment-item-head">' +
+                '<strong>' + escapeHTML(item.author) + badge + '</strong>' +
+                '<span>' + escapeHTML(item.date) + '</span>' +
+              '</div>' +
+              '<p>' + escapeHTML(item.text) + '</p>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      formEl.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const author = formEl.author.value.trim();
+        const text = formEl.text.value.trim();
+        const area = formEl.area ? formEl.area.value : '';
+        if (!author || !text) return;
+
+        const items = JSON.parse(localStorage.getItem(storageKey) || '[]');
+        items.unshift({
+          author: author,
+          area: area,
+          text: text,
+          date: new Date().toLocaleDateString('pt-BR')
+        });
+        localStorage.setItem(storageKey, JSON.stringify(items));
+        formEl.reset();
+        render();
+      });
+
+      render();
+    }
+
+    posts.forEach(function (post) {
+      const postId = post.getAttribute('data-post-id');
+      const ratingKey = 'ludgero_rating_' + postId;
+      const commentsKey = 'ludgero_comments_' + postId;
+      const suggestionsKey = 'ludgero_suggestions_' + postId;
+
+      const starBtns = post.querySelectorAll('.star-btn');
+      const summaryEl = post.querySelector('.rating-summary');
+      const commentForm = post.querySelector('[data-comment-form]');
+      const commentList = post.querySelector('[data-comment-list]');
+      const suggestionForm = post.querySelector('[data-suggestion-form]');
+      const suggestionList = post.querySelector('[data-suggestion-list]');
+
+      function renderRating() {
+        const saved = JSON.parse(localStorage.getItem(ratingKey) || 'null');
+        const currentStars = saved ? saved.stars : 0;
+        starBtns.forEach(function (btn) {
+          const val = Number(btn.getAttribute('data-star'));
+          btn.classList.toggle('active', val <= currentStars);
+        });
+        if (saved && saved.stars > 0) {
+          summaryEl.textContent = 'Avaliação registrada: ' + saved.stars + ' de 5 estrelas';
+        } else {
+          summaryEl.textContent = 'Clique nas estrelas para avaliar';
+        }
+      }
+
+      starBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const stars = Number(btn.getAttribute('data-star'));
+          localStorage.setItem(ratingKey, JSON.stringify({ stars: stars, date: new Date().toISOString() }));
+          renderRating();
+        });
+      });
+
+      renderRating();
+      bindEntryList(commentsKey, commentForm, commentList, 'Nenhum comentário publicado ainda.', '');
+      bindEntryList(suggestionsKey, suggestionForm, suggestionList, 'Nenhuma sugestão enviada ainda.', 'Sugestão');
+    });
+
+    bindEntryList(
+      'ludgero_general_suggestions',
+      document.getElementById('generalSuggestionForm'),
+      document.getElementById('generalSuggestionList'),
+      'Nenhuma sugestão geral registrada ainda. Envie a primeira sugestão de tema!',
+      ''
+    );
+  </script>
+</body>
+</html>
