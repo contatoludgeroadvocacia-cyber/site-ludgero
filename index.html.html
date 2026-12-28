@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ludgero Advocacia | Dr. Paulo Ricardo Ludgero — OAB/PR 70.965</title>
+  <meta name="description" content="Ludgero Advocacia — Dr. Paulo Ricardo Ludgero (OAB/PR 70.965). Mais de 15 anos de atuação jurídica. Sede em Fazenda Rio Grande/PR e atendimento por videoconferência para todo o Brasil.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/jpeg" href="img/logo.png.jpg">
+  <style>
+    :root {
+      --navy-dark: #0b192c;
+      --navy: #132a46;
+      --navy-light: #1e3f66;
+      --gold: #c59b27;
+      --gold-light: #dfb84c;
+      --bg-light: #f6f8fb;
+      --white: #ffffff;
+      --text-main: #1f2937;
+      --text-muted: #4b5563;
+      --border: #e5e7eb;
+      --telegram: #229ED9;
+      --whatsapp: #1ebe5d;
+      --shadow: 0 10px 25px rgba(11, 25, 44, 0.08);
+      --radius: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background-color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Barra Superior */
+    .topbar {
+      background-color: var(--navy-dark);
+      color: #d1d5db;
+      font-size: 0.85rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(197, 155, 39, 0.25);
+    }
+
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .topbar-links {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .topbar-links a:hover {
+      color: var(--gold-light);
+    }
+
+    /* Cabeçalho e Navegação */
+    header {
+      background-color: var(--navy);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      background-color: var(--navy-dark);
+    }
+
+    .brand-text h1 {
+      font-size: 1.2rem;
+      letter-spacing: 0.8px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      font-size: 0.8rem;
+      color: var(--gold-light);
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .nav-menu a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: #f3f4f6;
+      transition: color 0.2s;
+    }
+
+    .nav-menu a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-blog {
+      border: 1px solid var(--gold);
+      color: var(--gold-light) !important;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+
+    .nav-blog:hover {
+      background-color: rgba(197, 155, 39, 0.16);
+    }
+
+    .nav-cta {
+      background-color: var(--gold);
+      color: var(--navy-dark) !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 700 !important;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--gold-light);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: var(--white);
+      font-size: 1.4rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    /* Hero Institucional */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, var(--navy-light) 100%);
+      color: var(--white);
+      padding: 70px 0 62px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: rgba(197, 155, 39, 0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h2 {
+      font-size: 2.3rem;
+      line-height: 1.2;
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: #e5e7eb;
+      margin-bottom: 26px;
+      max-width: 650px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: transform 0.15s, opacity 0.2s, background-color 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-telegram {
+      background-color: var(--telegram);
+      color: var(--white);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--navy-dark);
+      font-weight: 700;
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold-light);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      border: 1.5px solid var(--gold);
+      color: var(--gold-light);
+    }
+
+    .btn-outline:hover {
+      background-color: rgba(197, 155, 39, 0.12);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(197, 155, 39, 0.4);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+    }
+
+    .hero-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      border: 3px solid var(--gold);
+      object-fit: cover;
+    }
+
+    .hero-card h3 {
+      font-size: 1.15rem;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .hero-card .oab {
+      color: var(--gold-light);
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .hero-card .exp-tag {
+      display: inline-block;
+      background-color: rgba(197, 155, 39, 0.2);
+      color: var(--gold-light);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 3px 12px;
+      border-radius: 14px;
+      margin-bottom: 12px;
+    }
+
+    .hero-card p {
+      font-size: 0.9rem;
+      color: #d1d5db;
+      margin-bottom: 0;
+    }
+
+    /* Faixa Modalidades de Atendimento */
+    .attendance-bar {
+      background-color: var(--white);
+      padding: 34px 0 10px;
+    }
+
+    .attendance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+
+    .attendance-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .attendance-card h3 {
+      color: var(--navy);
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    .attendance-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Faixa Assistente Virtual Telegram */
+    .bot-banner {
+      background-color: var(--white);
+      padding: 26px 0 36px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .bot-box {
+      background: var(--bg-light);
+      border-left: 5px solid var(--telegram);
+      border-radius: var(--radius);
+      padding: 26px 30px;
+      box-shadow: var(--shadow);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .bot-info h3 {
+      color: var(--navy);
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+
+    .bot-info p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 700px;
+    }
+
+    /* Seções Gerais */
+    section {
+      padding: 66px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 44px;
+    }
+
+    .section-tag {
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 1.2px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: 1.95rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Áreas de Atuação */
+    .areas-section {
+      background-color: var(--white);
+    }
+
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 28px;
+    }
+
+    .area-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .area-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+
+    .area-img {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+      background-color: var(--navy-dark);
+    }
+
+    .area-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .area-body h3 {
+      color: var(--navy);
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--gold);
+      display: inline-block;
+    }
+
+    .area-body p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      flex-grow: 1;
+      text-align: justify;
+    }
+
+    .area-footer {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .area-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: all 0.2s;
+    }
+
+    .area-link:hover {
+      background-color: var(--navy);
+      color: var(--white);
+      border-color: var(--navy);
+    }
+
+    /* Sobre e Currículo */
+    .about-section {
+      background-color: var(--bg-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .profile-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .profile-box img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 16px;
+      object-fit: cover;
+    }
+
+    .profile-box h3 {
+      color: var(--navy);
+      font-size: 1.2rem;
+    }
+
+    .profile-box span {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .profile-box small {
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      display: block;
+      margin-top: 6px;
+    }
+
+    .curriculum-content h3 {
+      color: var(--navy);
+      font-size: 1.5rem;
+      margin-bottom: 14px;
+    }
+
+    .curriculum-content p {
+      color: var(--text-main);
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    .academic-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-top: 20px;
+    }
+
+    .academic-box h4 {
+      color: var(--navy);
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+      border-left: 4px solid var(--gold);
+      padding-left: 10px;
+    }
+
+    .academic-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 10px 20px;
+    }
+
+    .academic-list li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .academic-list li::before {
+      content: "•";
+      color: var(--gold);
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+
+    /* Seção Blog Interno do Site */
+    .blog-section {
+      background-color: var(--white);
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .blog-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .blog-card small {
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.78rem;
+      letter-spacing: 0.6px;
+    }
+
+    .blog-card h4 {
+      color: var(--navy);
+      font-size: 1.12rem;
+      margin-bottom: 10px;
+    }
+
+    .blog-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .blog-cta-box {
+      text-align: center;
+      padding: 26px;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .blog-cta-box p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+
+    .external-blogs {
+      margin-top: 18px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .external-blogs a {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* Atendimento e Canais */
+    .contact-section {
+      background-color: var(--navy);
+      color: var(--white);
+    }
+
+    .contact-section .section-header h2 {
+      color: var(--white);
+    }
+
+    .contact-section .section-header p {
+      color: #d1d5db;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .contact-card h3 {
+      color: var(--gold-light);
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p, .contact-card a {
+      color: #e5e7eb;
+      font-size: 0.94rem;
+      word-break: break-word;
+    }
+
+    .contact-card a:hover {
+      color: var(--gold-light);
+      text-decoration: underline;
+    }
+
+    /* Rodapé e Conformidade OAB / LGPD */
+    footer {
+      background-color: var(--navy-dark);
+      color: #9ca3af;
+      padding: 44px 0 28px;
+      font-size: 0.88rem;
+      border-top: 3px solid var(--gold);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 30px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-title {
+      color: var(--white);
+      font-size: 1.05rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .legal-notices {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      line-height: 1.55;
+      color: #9ca3af;
+    }
+
+    .legal-notices p {
+      margin-bottom: 8px;
+    }
+
+    /* Botão Flutuante Telegram */
+    .floating-bot {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background-color: var(--telegram);
+      color: var(--white);
+      padding: 12px 18px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .floating-bot:hover {
+      background-color: #1b88bd;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .about-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h2 {
+        font-size: 1.85rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--navy-dark);
+        padding: 16px;
+        border-radius: 8px;
+        margin-top: 10px;
+      }
+
+      .nav-menu.active {
+        display: flex;
+      }
+
+      .navbar {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra Superior Institucional -->
+  <div class="topbar">
+    <div class="container">
+      <div>Dr. Paulo Ricardo Ludgero — <strong>OAB/PR 70.965</strong> | Mais de 15 anos de atuação • Fazenda Rio Grande/PR e Videoconferência em todo o Brasil</div>
+      <div class="topbar-links">
+        <a href="https://instagram.com/ludgero.advogado" target="_blank" rel="noopener noreferrer">Instagram: @ludgero.advogado</a>
+        <span>|</span>
+        <a href="https://www.facebook.com/search/top?q=Ludgero%20Advogado" target="_blank" rel="noopener noreferrer">Facebook: Ludgero Advogado</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="#inicio" class="brand">
+          <img src="img/logo.png.jpg" alt="Logotipo Ludgero Advocacia">
+          <div class="brand-text">
+            <h1>LUDGERO ADVOCACIA</h1>
+            <span>Dr. Paulo Ricardo Ludgero • OAB/PR 70.965</span>
+          </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#areas">Áreas de Atuação</a></li>
+          <li><a href="#sobre">O Advogado</a></li>
+          <li><a href="blog.html" class="nav-blog">Blog</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="nav-cta">Assistente Telegram</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">MAIS DE 15 ANOS DE ATUAÇÃO • FAZENDA RIO GRANDE/PR E TODO O BRASIL</span>
+          <h2>Experiência, técnica jurídica e orientação preventiva para proteger seus direitos</h2>
+          <p>
+            Com <strong>mais de 15 anos de atuação na advocacia</strong>, o escritório <strong>Ludgero Advocacia</strong>, sediado em <strong>Fazenda Rio Grande — Paraná</strong>, oferece atendimento presencial mediante agendamento e atendimento online por <strong>videoconferência para clientes em todo o Brasil</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="btn btn-telegram">
+              Assistente Virtual no Telegram
+            </a>
+            <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20Dr.%20Paulo.%20Vim%20pelo%20site%20Ludgero%20Advocacia%20e%20gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              WhatsApp: (41) 99112-5374
+            </a>
+            <a href="blog.html" class="btn btn-outline">Acessar Blog Jurídico</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img src="img/logo.png.jpg" alt="Brasão Ludgero Advocacia">
+          <h3>Ludgero Advocacia</h3>
+          <span class="oab">OAB/PR 70.965</span>
+          <div class="exp-tag">Mais de 15 anos de atuação</div>
+          <p>Sede em Fazenda Rio Grande/PR e atuação em processos eletrônicos em todos os tribunais do país.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modalidades de Atendimento -->
+    <div class="attendance-bar">
+      <div class="container">
+        <div class="attendance-grid">
+          <div class="attendance-card">
+            <h3>Escritório em Fazenda Rio Grande — Paraná</h3>
+            <p>
+              Sede localizada em <strong>Fazenda Rio Grande/PR</strong>, com mais de 15 anos de trajetória jurídica. Reuniões presenciais reservadas mediante agendamento prévio para análise detalhada do seu caso.
+            </p>
+          </div>
+          <div class="attendance-card">
+            <h3>Atendimento por Videoconferência (Todo o Brasil)</h3>
+            <p>
+              Consultas jurídicas completas por chamada de vídeo com hora marcada, envio digital de documentos e atuação em processos judiciais eletrônicos em qualquer estado do Brasil.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Destaque Bot Oficial no Telegram -->
+    <div class="bot-banner">
+      <div class="container">
+        <div class="bot-box">
+          <div class="bot-info">
+            <h3>Seu processo na palma da mão!</h3>
+            <p>
+              Esse é o novo visual do <strong>Ludgero Advogado</strong>, o nosso assistente virtual oficial no Telegram. Realize triagem inicial, escolha a área jurídica e organize seu atendimento de forma rápida e segura.
+            </p>
+          </div>
+          <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="btn btn-telegram">
+            Acessar @AdvogadoLudgero_bot
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Áreas de Atuação -->
+    <section id="areas" class="areas-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Especialidades</span>
+          <h2>Áreas de Atuação</h2>
+          <p>Atuação consultiva e contenciosa pautada pela técnica jurídica, clareza na orientação e compromisso ético.</p>
+        </div>
+
+        <div class="areas-grid">
+          <!-- Direito Cível -->
+          <article class="area-card">
+            <img src="img/civil.jpg.jpeg" alt="Direito Cível - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito Cível</h3>
+              <p>
+                Conflitos civis afetam o patrimônio, a família e a tranquilidade, e pedem solução técnica e segura. O Ludgero Advocacia é especialista em Direito Cível e atua em contratos, indenizações, cobranças, direito do consumidor, questões imobiliárias, família e sucessões. Orientação preventiva e defesa judicial para proteger o que é seu.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20C%C3%ADvel." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito do Consumidor -->
+          <article class="area-card">
+            <img src="img/consumidor.jpg.jpeg" alt="Direito do Consumidor - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito do Consumidor</h3>
+              <p>
+                A proteção do consumidor está garantida na Constituição, e fazê-la valer exige atuação técnica. O Ludgero Advocacia é especialista em Direito do Consumidor e atua em negativação indevida, cobranças abusivas, fraudes bancárias e em cartões, problemas com voos e compras, produtos e serviços defeituosos, planos de saúde e fornecimento de energia. Defesa firme para equilibrar a relação entre você e as empresas.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20do%20Consumidor." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito Digital -->
+          <article class="area-card">
+            <img src="img/Direito Digital.jpeg" onerror="this.onerror=null;this.src='img/digital.jpg.jpg';" alt="Direito Digital - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito Digital</h3>
+              <p>
+                Na era dos dados, proteger direitos exige entender de lei e de tecnologia. O Ludgero Advocacia é especialista em Direito Digital e atua em proteção de dados (LGPD), fraudes e golpes virtuais, crimes cibernéticos, remoção de conteúdo, contratos eletrônicos e responsabilidade de plataformas. Defesa jurídica para a sua vida e o seu negócio no ambiente digital.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20Digital." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito de Família -->
+          <article class="area-card">
+            <img src="img/familia.jpg.jpeg" alt="Direito de Família - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito de Família</h3>
+              <p>
+                Questões de família pedem sensibilidade para ouvir e firmeza para proteger direitos. O Ludgero Advocacia é especialista em Direito de Família e atua em divórcio, união estável, guarda, convivência, pensão alimentícia, partilha de bens e inventário. Atendimento reservado e humanizado, com busca de acordo sempre que possível e defesa judicial quando necessário.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20de%20Fam%C3%ADlia." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito Penal -->
+          <article class="area-card">
+            <img src="img/penal.jpg.jpg" alt="Direito Penal - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito Penal</h3>
+              <p>
+                Uma acusação coloca em jogo a liberdade, o nome e o futuro, e exige defesa técnica desde o primeiro momento. O Ludgero Advocacia é especialista em Direito Penal e atua em prisão em flagrante, audiência de custódia, acompanhamento em delegacia, habeas corpus, defesa em processos criminais, recursos e execução penal. Atuação sigilosa, firme e atenta às garantias de cada cliente.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20Penal." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito Empresarial -->
+          <article class="area-card">
+            <img src="img/empresarial.jpg.jpg" alt="Direito Empresarial - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito Empresarial</h3>
+              <p>
+                Crescer com segurança exige decisões juridicamente bem estruturadas. O Ludgero Advocacia é especialista em Direito Empresarial e atua em constituição e alteração de sociedades, contratos, acordos de sócios, cobrança e recuperação de crédito, contencioso empresarial e prevenção de riscos. Assessoria para proteger o patrimônio e sustentar a evolução do seu negócio.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20Empresarial." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito Condominial -->
+          <article class="area-card">
+            <img src="img/condonominial.jpg.jpeg" alt="Direito Condominial - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito Condominial</h3>
+              <p>
+                A boa convivência em condomínio depende de regras claras e de gestão juridicamente segura. O Ludgero Advocacia é especialista em Direito Condominial e atua em convenções e regimentos internos, assembleias, cobrança de cotas em atraso, conflitos entre condôminos, contratos com prestadores e assessoria a síndicos e administradoras. Segurança, equilíbrio e gestão legal para o seu condomínio.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20Condominial." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Direito Eleitoral -->
+          <article class="area-card">
+            <img src="img/eleitoral.jpg.jpg" alt="Direito Eleitoral - Ludgero Advocacia" class="area-img">
+            <div class="area-body">
+              <h3>Direito Eleitoral</h3>
+              <p>
+                Uma candidatura se decide nas urnas, mas também exige segurança jurídica antes, durante e depois do pleito. O Ludgero Advocacia é especialista em Direito Eleitoral e atua em registro de candidaturas, propaganda eleitoral, direito de resposta, prestação de contas e ações de investigação e impugnação de mandato. Defesa técnica para candidatos, partidos e mandatários.
+              </p>
+              <div class="area-footer">
+                <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="area-link">Atendimento no Telegram</a>
+                <a href="https://wa.me/5541991125374?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20em%20Direito%20Eleitoral." target="_blank" rel="noopener noreferrer" class="area-link">WhatsApp</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre o Advogado / Currículo -->
+    <section id="sobre" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Trajetória Acadêmica e Profissional</span>
+          <h2>Sobre o Advogado</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="profile-box">
+            <img src="img/perfil.jpeg" alt="Dr. Paulo Ricardo Ludgero">
+            <h3>Dr. Paulo Ricardo Ludgero</h3>
+            <span>OAB/PR 70.965</span>
+            <small>Mais de 15 anos de atuação • Fazenda Rio Grande/PR</small>
+          </div>
+
+          <div class="curriculum-content">
+            <h3>Mais de 15 Anos de Experiência e Atualização Jurídica Contínua</h3>
+            <p>
+              <strong>Paulo Ricardo Ludgero</strong>, nascido em 1975, graduou-se em Ciências Jurídicas e é advogado regularmente inscrito na Ordem dos Advogados do Brasil, Seção Paraná (<strong>OAB/PR 70.965</strong>), acumulando <strong>mais de 15 anos de experiência profissional</strong> com sede em <strong>Fazenda Rio Grande — Paraná</strong>. Desde a vida acadêmica dedica-se à produção de artigos para periódicos e portais jurídicos, aliando pesquisa aprofundada à prática forense e consultiva.
+            </p>
+            <p>
+              Atualmente é <strong>Doutorando em Direito Constitucional pela Universidade de Buenos Aires (UBA)</strong> e reúne ampla formação multidisciplinar em nível de pós-graduação para atender pessoas físicas, famílias, condomínios, empresas e entidades do Terceiro Setor.
+            </p>
+
+            <div class="academic-box">
+              <h4>Títulos, Pós-Graduações e Especializações</h4>
+              <ul class="academic-list">
+                <li><strong>Doutorando em Direito Constitucional</strong> — Universidade de Buenos Aires (UBA)</li>
+                <li><strong>Pós-Graduação em Direito Digital</strong> — Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS, 2023)</li>
+                <li><strong>Pós-Graduação em Direito Criminal com especialidade em Compliance Empresarial</strong> — Fundação Getulio Vargas (FGV, 2020)</li>
+                <li><strong>Especialista em Direito Empresarial com ênfase no Terceiro Setor</strong> — Fundação Getulio Vargas (FGV, 2019)</li>
+                <li><strong>Especialista em Direito Criminal</strong> — Pontifícia Universidade Católica de São Paulo (PUC-SP)</li>
+                <li><strong>Pós-Graduação em Direito Processual Civil</strong> — Universidade Cândido Mendes (UCAM - Rio de Janeiro)</li>
+                <li><strong>Especialista em Assessoria Jurídica para o Terceiro Setor</strong> (ONGs, Igrejas e Associações)</li>
+                <li><strong>Pós-Graduação em Direito Imobiliário</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direito Penal, Processo Penal e Prática Criminal</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Tribunal do Júri e Execução Penal</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direito Constitucional Aplicado</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direito Eleitoral</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direito Tributário, Processo Tributário e Prática Tributária</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Advocacia e Consultoria para Micro, Pequenas e Médias Empresas</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direito Ambiental, ESG e Sustentabilidade Corporativa</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direito do Agronegócio</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Gestão Pública</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direitos Humanos</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direitos das Mulheres</strong> (2026)</li>
+                <li><strong>Pós-Graduação em Direitos das Pessoas Vulneráveis</strong> (2026)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Interno do Escritório -->
+    <section id="blog" class="blog-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Publicações e Artigos</span>
+          <h2>Blog Jurídico Ludgero Advocacia</h2>
+          <p>Leia nossos artigos informativos diretamente dentro do site, avalie os conteúdos e deixe seus comentários abaixo de cada publicação.</p>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div>
+              <small>Direito Digital e LGPD</small>
+              <h4>Golpes Virtuais, Fraudes Bancárias e Proteção de Dados: Como Agir</h4>
+              <p>Entenda quais medidas jurídicas e probatórias devem ser adotadas imediatamente em casos de invasão de contas, golpes digitais e vazamento de dados.</p>
+            </div>
+            <a href="blog.html#artigo-1" class="area-link">Ler artigo no Blog →</a>
+          </article>
+
+          <article class="blog-card">
+            <div>
+              <small>Direito do Consumidor</small>
+              <h4>Negativação Indevida e Cobranças Abusivas: Seus Direitos Garantidos</h4>
+              <p>Saiba quando a inscrição em cadastros de inadimplentes gera dever de indenizar e como solicitar a exclusão rápida do apontamento irregular.</p>
+            </div>
+            <a href="blog.html#artigo-2" class="area-link">Ler artigo no Blog →</a>
+          </article>
+
+          <article class="blog-card">
+            <div>
+              <small>Direito Cível e Família</small>
+              <h4>Planejamento Patrimonial, Contratos e Resolução Segura de Conflitos</h4>
+              <p>A importância da orientação jurídica preventiva na elaboração de contratos, inventários, partilhas e acordos familiares.</p>
+            </div>
+            <a href="blog.html#artigo-3" class="area-link">Ler artigo no Blog →</a>
+          </article>
+        </div>
+
+        <div class="blog-cta-box">
+          <p>Acesse a página completa do nosso blog para ler todos os artigos publicados no site, atribuir notas em estrelas e comentar.</p>
+          <a href="blog.html" class="btn btn-gold">Abrir Blog Completo do Escritório</a>
+          <div class="external-blogs">
+            Portais complementares independentes:
+            <a href="https://juriexpert.blogspot.com/" target="_blank" rel="noopener noreferrer">JuriExpert</a> •
+            <a href="https://visiolex.blogspot.com/" target="_blank" rel="noopener noreferrer">VisioLex</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Canais de Atendimento -->
+    <section id="contato" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Atendimento</span>
+          <h2>Endereço e Canais Oficiais de Contato</h2>
+          <p>Sede em Fazenda Rio Grande — Paraná (atendimento presencial agendado) e atendimento online por videoconferência para todo o Brasil.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Endereço do Escritório</h3>
+            <p><strong>Fazenda Rio Grande — Paraná</strong></p>
+            <p style="margin-top: 6px;">Atendimento presencial mediante agendamento prévio e por videoconferência em todo o Brasil.</p>
+          </div>
+
+          <div class="contact-card">
+            <h3>Assistente Virtual (Telegram)</h3>
+            <p>Triagem rápida e acompanhamento de atendimento:</p>
+            <p style="margin-top: 8px;"><a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer">t.me/AdvogadoLudgero_bot</a></p>
+          </div>
+
+          <div class="contact-card">
+            <h3>WhatsApp Profissional</h3>
+            <p>Agendamento de videoconferência ou consulta presencial:</p>
+            <p style="margin-top: 8px;"><a href="https://wa.me/5541991125374" target="_blank" rel="noopener noreferrer">(41) 99112-5374</a></p>
+          </div>
+
+          <div class="contact-card">
+            <h3>E-mail e Redes Sociais</h3>
+            <p><a href="mailto:contatoludgeroadvocacia@gmail.com">contatoludgeroadvocacia@gmail.com</a></p>
+            <p style="margin-top: 6px;">Instagram: <a href="https://instagram.com/ludgero.advogado" target="_blank" rel="noopener noreferrer">@ludgero.advogado</a></p>
+            <p style="margin-top: 4px;">Facebook: <a href="https://www.facebook.com/search/top?q=Ludgero%20Advogado" target="_blank" rel="noopener noreferrer">Ludgero Advogado</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">LUDGERO ADVOCACIA</div>
+          <p>Dr. Paulo Ricardo Ludgero — Advogado inscrito na OAB/PR sob o nº 70.965.</p>
+          <p>Sede em <strong>Fazenda Rio Grande — Paraná</strong> | <strong>Mais de 15 anos de atuação</strong>, com atendimento presencial agendado e por videoconferência em todo o Brasil.</p>
+        </div>
+        <div>
+          <div class="footer-title">Canais Diretos</div>
+          <p>Telegram: <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer">@AdvogadoLudgero_bot</a></p>
+          <p>WhatsApp: <a href="https://wa.me/5541991125374" target="_blank" rel="noopener noreferrer">(41) 99112-5374</a></p>
+          <p>E-mail: <a href="mailto:contatoludgeroadvocacia@gmail.com">contatoludgeroadvocacia@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="legal-notices">
+        <p><strong>Aviso Ético (Provimento nº 205/2021 do CFOAB):</strong> Este site possui caráter estritamente informativo e institucional, vedada a mercantilização da advocacia ou promessa de resultado. As informações aqui disponibilizadas não substituem consulta jurídica individualizada.</p>
+        <p><strong>Privacidade e Proteção de Dados (LGPD — Lei nº 13.709/2018):</strong> Este site não realiza coleta automatizada de dados pessoais sensíveis nem utiliza cookies de rastreamento publicitário. Ao iniciar contato voluntário pelos canais externos (Telegram, WhatsApp ou e-mail), suas informações são tratadas sob sigilo profissional advocatício.</p>
+        <p style="margin-top: 12px; color: #d1d5db;">© 2026 Ludgero Advocacia — Fazenda Rio Grande/PR — Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante -->
+  <a href="https://t.me/AdvogadoLudgero_bot" target="_blank" rel="noopener noreferrer" class="floating-bot" aria-label="Falar com Assistente Virtual no Telegram">
+    Telegram • Assistente Virtual
+  </a>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', function () {
+      navMenu.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-menu a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
